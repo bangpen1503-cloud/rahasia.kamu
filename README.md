@@ -1,0 +1,2 @@
+# rahasia.kamu
+untuk kekasihku
